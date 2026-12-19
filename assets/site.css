@@ -1,0 +1,172 @@
+/* FeschLab3D, feschlab3d.com. Polices servies par le site lui-même (SIL OFL 1.1, voir assets/fonts/). */
+@font-face{font-family:'Atkinson Hyperlegible';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/atkinson-hyperlegible-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Atkinson Hyperlegible';font-style:italic;font-weight:400;font-display:swap;src:url(fonts/atkinson-hyperlegible-latin-400-italic.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Atkinson Hyperlegible';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/atkinson-hyperlegible-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Libre Caslon Display';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/libre-caslon-display-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Libre Caslon Text';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/libre-caslon-text-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Libre Caslon Text';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/libre-caslon-text-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+:root{
+  --fond:#F5EDE8; --texte:#262626; --texte-2:#3F3834; --texte-3:#5E5550; --titre:#1A2238;
+  --brique:#8D250D; --orange:#C75D1A; --bleu:#36487E; --bord:#DCCBBE; --rose:#F2D9C7;
+  --serif-titre:'Libre Caslon Display',Georgia,serif;
+  --serif:'Libre Caslon Text',Georgia,serif;
+  --sans:'Atkinson Hyperlegible','Segoe UI',Arial,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--fond);color:var(--texte);font-family:var(--sans);font-size:17px;line-height:1.55}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--bleu)}
+a:hover{color:var(--brique)}
+:focus-visible{outline:3px solid var(--bleu);outline-offset:3px}
+.evitement{position:absolute;left:-9999px;top:12px;z-index:10;padding:10px 18px;border-radius:999px;background:var(--titre);color:#fff;font-weight:700}
+.evitement:focus{left:16px;color:#fff}
+.conteneur{max-width:1200px;margin:0 auto;padding-left:32px;padding-right:32px}
+
+/* En-tête */
+.entete{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:18px;padding-bottom:18px}
+.marque{display:flex;align-items:center;gap:14px;color:var(--titre);text-decoration:none}
+.marque:hover{color:var(--titre)}
+.marque img{width:56px;height:56px}
+.marque-nom{display:block;font-family:var(--serif-titre);font-size:28px;line-height:1.15}
+.marque-lieu{display:block;font-size:14px;line-height:1.15;color:var(--texte-3)}
+.menu ul{display:flex;flex-wrap:wrap;gap:4px 6px;margin:0;padding:0;list-style:none}
+.menu a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;font-weight:700;text-decoration:none}
+
+/* Bande de briques, comme sur les blasons */
+.briques{height:22px;background:repeating-linear-gradient(90deg,var(--brique) 0 40px,var(--fond) 40px 44px,var(--orange) 44px 84px,var(--fond) 84px 88px) top/100% 14px no-repeat,linear-gradient(var(--bleu),var(--bleu)) bottom/100% 2px no-repeat}
+
+/* Textes */
+h1,h2{margin:0;font-family:var(--serif-titre);font-weight:400;color:var(--titre)}
+h1{font-size:clamp(42px,5.2vw,72px);line-height:1.05}
+h2{font-size:clamp(32px,3.6vw,48px);line-height:1.1}
+h3{margin:0;font-family:var(--serif);font-weight:700;font-size:23px;line-height:1.25;color:var(--titre)}
+.surtitre{margin:0;font-size:15px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--brique)}
+.chapo{margin:0;max-width:36em;font-size:18px;color:var(--texte-2)}
+.note{margin:0;font-size:15px;color:var(--texte-3)}
+.sans-coupure{white-space:nowrap}
+.chapo,.note{text-wrap:pretty}
+
+/* Boutons et pastilles */
+.boutons{display:flex;flex-wrap:wrap;gap:14px}
+.bouton{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border:2px solid var(--brique);border-radius:999px;background:var(--brique);color:#fff;font-size:17px;font-weight:700;text-decoration:none}
+.bouton:hover{color:#fff;filter:brightness(1.18)}
+.bouton svg{flex:none}
+button.bouton{font-family:inherit;line-height:1.2;cursor:pointer}
+.bouton-contour{background:transparent;border-color:var(--bleu);color:var(--bleu)}
+.bouton-contour:hover{color:var(--brique);border-color:var(--brique);filter:none}
+.pastille{display:inline-flex;align-items:center;min-height:30px;padding:0 14px;border-radius:999px;background:var(--bleu);color:#fff;font-size:14px;font-weight:700}
+
+/* Accueil */
+.accueil{display:flex;flex-wrap:wrap;align-items:center;gap:40px 64px;padding-top:72px;padding-bottom:88px}
+.accueil-texte{flex:1 1 460px;min-width:0;display:flex;flex-direction:column;gap:20px}
+.accueil-texte .chapo{font-size:19px;max-width:34em}
+.accueil-blason{flex:0 1 440px;min-width:0;display:flex;justify-content:center}
+.accueil-blason img{width:100%;max-width:440px}
+
+/* Sections */
+.section{padding-top:88px;padding-bottom:88px}
+.tete-section{max-width:760px;display:flex;flex-direction:column;gap:12px;margin-bottom:40px}
+
+/* Logiciels */
+.cartes{display:flex;flex-wrap:wrap;gap:28px;margin:0;padding:0;list-style:none}
+.carte{flex:1 1 300px;min-width:0;display:flex;flex-direction:column;align-items:center;gap:14px;padding:28px 26px 30px;border:1px solid var(--bord);border-radius:16px;text-align:center}
+.carte img{width:220px;height:220px}
+.carte p{margin:0;color:var(--texte-2)}
+
+/* Animations */
+.animations{display:flex;flex-wrap:wrap;align-items:center;gap:40px 64px}
+.animations-blason{flex:0 1 380px;min-width:0;display:flex;justify-content:center}
+.animations-blason img{width:100%;max-width:380px}
+.animations-texte{flex:1 1 520px;min-width:0;display:flex;flex-direction:column;gap:18px}
+.parties{display:flex;flex-wrap:wrap;gap:16px;margin:4px 0 0;padding:0;list-style:none}
+.parties li{flex:1 1 220px;min-width:0;display:flex;flex-direction:column;gap:6px;padding:18px 20px;border:2px solid var(--bord);border-radius:14px}
+.partie-titre{font-family:var(--serif);font-weight:700;font-size:20px;line-height:1.25;color:var(--titre)}
+.partie-contenu{font-size:16px;color:var(--texte-2)}
+
+/* Models */
+.models{display:flex;flex-wrap:wrap-reverse;align-items:center;gap:40px 64px}
+.gallery{display:flex;flex-wrap:wrap;align-items:center;gap:40px 64px}
+.models-texte,.gallery-texte{flex:1 1 520px;min-width:0;display:flex;flex-direction:column;gap:18px;container-type:inline-size}
+.models-blason,.gallery-blason{flex:0 1 380px;min-width:0;display:flex;justify-content:center}
+.models-blason img,.gallery-blason img{width:100%;max-width:380px}
+.maquettes{margin:4px 0 0;padding:0;list-style:none;border-bottom:1px solid var(--bord)}
+.maquettes li{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 20px;padding:10px 0;border-top:1px solid var(--bord)}
+.maquettes a{font-family:var(--serif);font-weight:700;font-size:19px;line-height:1.3;color:var(--titre);text-decoration:none}
+.maquettes a:hover{color:var(--brique);text-decoration:underline}
+.maquette-niveau{font-size:15px;color:var(--texte-3)}
+@container (max-width:539px){.maquettes li{flex-direction:column;gap:0}}
+
+/* Store */
+.store-tete{display:flex;flex-wrap:wrap-reverse;align-items:center;gap:32px 56px;margin-bottom:40px}
+.store-tete:last-child{margin-bottom:0}
+.store-tete-texte{flex:1 1 520px;min-width:0;display:flex;flex-direction:column;gap:14px}
+.ligne-surtitre{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.store-blason{flex:0 1 280px;min-width:0;display:flex;justify-content:center}
+.store-blason img{width:100%;max-width:280px}
+
+
+/* Pied de page */
+.pied-haut{display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px;padding-top:44px;padding-bottom:28px}
+.pied-marque{flex:1 1 220px;min-width:0;display:flex;align-items:center;gap:16px}
+.pied-marque img{width:72px;height:72px}
+.pied-marque p{margin:0;font-size:15px;color:var(--texte-3)}
+.pied-marque .pied-nom{font-family:var(--serif-titre);font-size:26px;line-height:1.2;color:var(--titre)}
+.pied-colonne{flex:0 0 auto;min-width:0}
+.pied-colonne p{margin:0 0 4px;font-weight:700;color:var(--titre)}
+.pied-colonne ul{margin:0;padding:0;list-style:none}
+.pied-colonne a{display:inline-flex;align-items:center;min-height:44px}
+.pied-bas{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;padding-top:18px;padding-bottom:36px;border-top:1px solid var(--bord);font-size:14px;color:var(--texte-3)}
+.pied-bas p{margin:0}
+
+/* Pages de texte : mentions légales, page introuvable */
+.page-texte{max-width:760px;padding-top:56px;padding-bottom:88px}
+.page-texte h1{font-size:clamp(36px,4.4vw,56px);margin-bottom:28px}
+.page-texte p,.page-texte li{color:var(--texte-2)}
+.page-texte p{margin:0 0 16px}
+.page-texte ul{margin:0 0 16px;padding-left:1.3em}
+.page-texte li{margin-bottom:8px}
+.page-texte strong{color:var(--texte)}
+.choix-audience{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
+.choix-audience span{flex:1 1 260px;min-width:0}
+.introuvable{display:flex;flex-direction:column;align-items:center;gap:20px;padding-top:56px;padding-bottom:96px;text-align:center}
+.introuvable img{width:min(60vw,300px)}
+.introuvable .boutons{justify-content:center}
+
+@media (max-width:560px){
+  .conteneur{padding-left:20px;padding-right:20px}
+  .accueil{padding-top:40px;padding-bottom:64px}
+  .section{padding-top:64px;padding-bottom:64px}
+  .marque-nom{font-size:24px}
+  .menu a{padding:0 10px}
+  .pied-haut{column-gap:24px}
+  .pied-colonne{flex:1 1 calc(50% - 12px)}
+}
+
+/* Version bêta (03/12/2026) */
+.note-beta{margin-top:8px;margin-bottom:28px}
+.note-beta p{margin:0;padding:16px 20px;border:1px solid var(--bleu);border-left-width:6px;border-radius:12px;line-height:1.55}
+.note-beta .pastille{min-height:24px;padding:0 10px;font-size:13px;margin-right:6px;vertical-align:1px}
+
+/* « À propos » (05/12/2026, « surtout un truc très discret ») : une ligne de titre, le volet « Qui fait FeschLab3D ? »
+   (le nom de l’auteur n’apparaît qu’en l’ouvrant, décision du 03/12/2026) et la ligne de contact */
+.apropos{display:flex;flex-direction:column;gap:8px;padding-top:36px;padding-bottom:44px;border-top:1px solid var(--bord);font-size:16px;color:var(--texte-2)}
+.apropos h2{font-family:var(--sans);font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--texte-3)}
+.apropos p{margin:0}
+.volet-apropos summary{width:max-content;max-width:100%;cursor:pointer;color:var(--bleu)}
+.volet-apropos summary:hover{color:var(--brique)}
+.volet-apropos summary:focus-visible{outline:3px solid var(--bleu);outline-offset:3px;border-radius:4px}
+.volet-apropos p{max-width:680px;margin-top:4px}
+
+/* Choix de la langue (05/12/2026), commun à tout feschlab3d.com : le choix est gardé sous la clé « feschlab3d-langue »
+   du stockage local, et lu par l’accueil, les animations, Models et Gallery (voir CLAUDE.md) */
+.menu{margin-left:auto}
+.langue{display:inline-flex;border:1px solid var(--titre);border-radius:999px;overflow:hidden}
+.langue a{display:inline-flex;align-items:center;min-height:38px;padding:0 14px;font-weight:700;color:var(--titre);text-decoration:none}
+.langue a:hover{color:var(--brique)}
+.langue a[aria-current]{background:var(--titre);color:#fff}
+.en .v-fr{display:none!important}
+html:not(.en) .v-en{display:none!important}
+.introuvable>div{display:flex;flex-direction:column;align-items:center;gap:20px}

@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://feschlab3d.com/sitemap.xml
+Sitemap: https://feschlab3d.com/animations/sitemap.xml
+Sitemap: https://feschlab3d.com/models/sitemap.xml
+Sitemap: https://feschlab3d.com/gallery/sitemap.xml
